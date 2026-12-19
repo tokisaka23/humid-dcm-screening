@@ -1,0 +1,12 @@
+{
+  "figures/fig1_effects.png": "649ee362b456ae490e76a0ad12716d412c8edb12e0975bc9273dd0b1d527edd9",
+  "figures/fig2_drivers.png": "9758bddce01d5b8517e5afcc458c1ef65854011f93279505022922d02094308a",
+  "figures/fig3_screening.png": "2583be5901d7c16e6e4a4261ef2f4ea95a4bf5780749002dfd86cf35c4a0789a",
+  "tables/tab1_baselines.tex": "e362e801904cbc242e7547795508fa77a2bc982d2ec388748fcff44f1a5575df",
+  "tables/tab2_ablation.tex": "28f3e9aee951cb9ea58752764be28ab07f60f3080cee157ff5811771921a840d",
+  "tables/tab3_slices.tex": "4ec2b4bb1a4946e864a953996b839aba5026220411be4915bbc3b317adbd5965",
+  "tables/tab4_stress.tex": "df1b8826001bdab52f591ec1a057d677371f5485a564c534239845bd8c133168",
+  "tables/tab5_seeds.tex": "e1c59ae84bb670647f5fc189238fca66a149840dde0acd9f03c0ce587a62cb0b",
+  "tables/tab6_nonnegative.tex": "c9bdd68a67e712afa11b09a5d7c2ab57c6015999cb5a4080eb05f2f6b09fa6f7",
+  "tables/tab7_topology.tex": "a0a49e0f24ca708cfaa931f89b2c5f51f1afa16a3b6f6174a08dc1a4e300f5a6"
+}

@@ -1,0 +1,12 @@
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.1
+pillow==12.3.0
+PyMuPDF==1.28.2
+# The remaining dependencies are only needed for Level 3.
+requests==2.32.5
+scikit-learn==1.9.0
+threadpoolctl==3.6.0
+xgboost==3.4.1
+torch==2.14.0
